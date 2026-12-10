@@ -26,6 +26,7 @@ SECRET_KEY = 'django-insecure-318naq)b33+&4g+o(0xc1$_&89_(+y5ck4g@*9l52y=-rsng1x
 DEBUG = True
 
 ALLOWED_HOSTS = ['learning-logs-j6yq.onrender.com']
+CSRF_TRUSTED_ORIGINS = ['https://learning-logs-j6yq.onrender.com']
 
 
 # Application definition
